@@ -1,9 +1,47 @@
 {
   "colorPalette": "electric-blue",
+  "axiTheme": "default",
+  "glass": false,
   "glassSurfaces": false,
-  "glassmorphic": false,
-  "axiDesign": false,
+  "generator": {
+    "app": "axibridge",
+    "version": "3.25.0"
+  },
   "entries": [
+    {
+      "id": "20261202-011306-49mj",
+      "title": "Salamander West",
+      "commanders": [
+        "Salamander West"
+      ],
+      "guild": {
+        "id": "D68FDD21-DB39-EE11-8465-0228F2FB5E53",
+        "name": "Cafe Latte",
+        "tag": "KOHI"
+      },
+      "dateStart": "2026-12-01T17:13:06.000Z",
+      "dateEnd": "2026-12-01T18:05:26.202Z",
+      "dateLabel": "12/2/2026, 1:13:06 AM - 12/2/2026, 2:05:26 AM",
+      "url": "https://r3SoLv.github.io/TvTvTv/?report=20261202-011306-49mj",
+      "publishedBy": "r3SoLv",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 14,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 3,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 13
+      }
+    },
     {
       "id": "20261004-003750-homj",
       "title": "Chonkolat Tinkleton",
