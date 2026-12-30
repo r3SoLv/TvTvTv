@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261230-011728-prny",
+      "title": "Aella Shieldpaw",
+      "commanders": [
+        "Aella Shieldpaw"
+      ],
+      "guild": {
+        "id": "338573C5-46B5-EE11-BA1F-124BD09C5957",
+        "name": "Les Tempêtes Vaillantes",
+        "tag": "Tv"
+      },
+      "dateStart": "2026-12-29T17:17:28.000Z",
+      "dateEnd": "2026-12-29T18:08:33.047Z",
+      "dateLabel": "12/30/2026, 1:17:28 AM - 12/30/2026, 2:08:33 AM",
+      "url": "https://r3SoLv.github.io/TvTvTv/?report=20261230-011728-prny",
+      "publishedBy": "r3SoLv",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 21,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 9,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261230-011728-7hvi",
       "title": "Aella Shieldpaw",
       "commanders": [
